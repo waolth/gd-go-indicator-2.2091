@@ -1,3 +1,6 @@
+# v1.3.1
+- Port to Geometry Dash 2.2091 and Geode v6
+
 # 1.3.0
 - Ported to Geometry Dash 2.2081
 - Added individual label scale option (thanks @glowrock)
